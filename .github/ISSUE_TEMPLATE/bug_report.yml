@@ -1,0 +1,45 @@
+name: Bug report
+description: Report a problem with portscan
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for filing a bug report.
+        Please share enough detail for someone else to reproduce the problem.
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Describe the bug and the result you expected.
+      placeholder: portscan exits with an error when...
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: List the exact command or inputs used.
+      placeholder: |
+        1. Run `portscan ...`
+        2. Observe the output
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Share platform details that might matter.
+      placeholder: |
+        - OS:
+        - Go version:
+        - portscan version or commit:
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant output
+      description: Paste errors, logs, or screenshots if helpful.
+      render: shell
